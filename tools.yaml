@@ -92,6 +92,7 @@ tools:
   #   pricing: Freemium
   #   tags: [design, editing, templates]
 
+  - {name: LobbyClip, url: "https://www.lobbyclip.com/", category: "Video & Animation", description: "Create short AI duo videos from two photos of friends, couples, or pets.", pricing: Paid, tags: [video-generation, photo-animation]}
   # # --- Video & Animation ---
   # - name: Runway
   #   url: https://runwayml.com
