@@ -93,6 +93,13 @@ tools:
   #   tags: [design, editing, templates]
 
   # # --- Video & Animation ---
+  - name: GenPlenty
+    url: https://genplenty.com/
+    category: Video & Animation
+    description: Turn a still image into a short video with a motion prompt and check the estimated credits before rendering.
+    pricing: Paid
+    tags: [video-generation, image-to-video]
+
   # - name: Runway
   #   url: https://runwayml.com
   #   category: Video & Animation
